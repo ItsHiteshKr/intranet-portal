@@ -1,0 +1,45 @@
+### Python / Backend
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+
+### Node / Frontend
+node_modules/
+dist/
+build/
+.next/
+out/
+coverage/
+
+### Environment / secrets
+.env
+.env.*
+!.env.example
+
+### IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+### Project generated files
+BackAuthApi/static/uploads/
+BackAuthApi/uploads/
+BackAuthApi/static/pdfs/
+BackAuthApi/static/css/*.map
+BackAuthApi/static/js/*.map
+FrontendPortal/.vite/
+FrontendPortal/.turbo/
